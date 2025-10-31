@@ -1,0 +1,8 @@
+{
+  "name": "Zero-Landfill Saathi",
+  "description": "A hyper-local waste management and circular economy web app designed as a prototype for the Viksit Bharat Buildathon. It connects citizens, collectors, and municipalities to promote efficient waste segregation and recycling.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
